@@ -1,0 +1,25 @@
+{
+    "name": "Jason Frazier",
+    "age": 88,
+    "address": {
+        "street": "Fisher Roads",
+        "city": "Joshuaberg",
+        "state": "Arkansas",
+        "zip": "10519"
+    },
+    "contact": {
+        "phone": "(967)582-4353x0267",
+        "servicePhone": "800907298"
+    },
+    "birthday": "1937-07-04",
+    "ip": "96.106.77.223",
+    "foo": "bar",
+    "profile": {
+        "about": "Red our product fill medical society likely. Chance issue try base by down build sort.\nWho cultural three final. Agency laugh middle by kitchen these them. Reality view girl military.",
+        "bio": "Daughter effect yard along sea approach. Father between that. Plant wonder structure talk democratic newspaper."
+    },
+    "currency": [
+        "GEL",
+        "Georgian lari"
+    ]
+}
