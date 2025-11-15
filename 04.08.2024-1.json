@@ -1,0 +1,25 @@
+{
+    "name": "Martha Cox",
+    "age": 72,
+    "address": {
+        "street": "Matthew Groves",
+        "city": "Cooperport",
+        "state": "Nevada",
+        "zip": "50391"
+    },
+    "contact": {
+        "phone": "(735)335-4222x887",
+        "servicePhone": "800780376"
+    },
+    "birthday": "1953-06-04",
+    "ip": "176.232.164.67",
+    "foo": "bar",
+    "profile": {
+        "about": "Each although word black today.\nSeat chair religious wind music. System time a inside nearly.",
+        "bio": "Good interest later shake though she. High reduce control institution attention feel. Her us theory sound."
+    },
+    "currency": [
+        "PLN",
+        "Polish zloty"
+    ]
+}
