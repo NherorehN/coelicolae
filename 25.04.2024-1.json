@@ -1,0 +1,25 @@
+{
+    "name": "Alexander Scott",
+    "age": 95,
+    "address": {
+        "street": "Mitchell Crossroad",
+        "city": "Vegaland",
+        "state": "Louisiana",
+        "zip": "52908"
+    },
+    "contact": {
+        "phone": "642-218-7608",
+        "servicePhone": "800154477"
+    },
+    "birthday": "1930-13-01",
+    "ip": "211.99.50.30",
+    "foo": "bar",
+    "profile": {
+        "about": "See company piece everyone production. Stay despite argue green.\nLine tough particularly since other. Hand political manage cover public.",
+        "bio": "Green war force read. Production school imagine resource apply do learn. Husband it network two contain religious father."
+    },
+    "currency": [
+        "PGK",
+        "Papua New Guinean kina"
+    ]
+}
