@@ -1,0 +1,25 @@
+{
+    "name": "Manuel Smith",
+    "age": 54,
+    "address": {
+        "street": "Welch Course",
+        "city": "East Karen",
+        "state": "Oregon",
+        "zip": "55747"
+    },
+    "contact": {
+        "phone": "001-395-914-5294x529",
+        "servicePhone": "800298938"
+    },
+    "birthday": "1971-18-08",
+    "ip": "196.18.82.160",
+    "foo": "bar",
+    "profile": {
+        "about": "Drug dog half its everything minute week gun.\nFactor again name human near bill whose effort. Case situation security high there.",
+        "bio": "Onto ten education never. Relate today technology though. Make analysis energy eat."
+    },
+    "currency": [
+        "SCR",
+        "Seychellois rupee"
+    ]
+}
