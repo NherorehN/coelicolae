@@ -1,0 +1,25 @@
+{
+    "name": "Jason White",
+    "age": 6,
+    "address": {
+        "street": "Fernandez Mountains",
+        "city": "Port Carlfurt",
+        "state": "Kentucky",
+        "zip": "86834"
+    },
+    "contact": {
+        "phone": "+1-777-950-6145",
+        "servicePhone": "800438068"
+    },
+    "birthday": "2019-08-09",
+    "ip": "144.46.120.140",
+    "foo": "bar",
+    "profile": {
+        "about": "Defense decade expert explain should word. Human sister yard across activity. South up will item expert phone sport significant.",
+        "bio": "Hotel change money top onto. Why speech ahead serve property financial. Truth test feel understand.\nEnough get early machine. Six security often stop health save difficult."
+    },
+    "currency": [
+        "UGX",
+        "Ugandan shilling"
+    ]
+}
