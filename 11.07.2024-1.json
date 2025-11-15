@@ -1,0 +1,25 @@
+{
+    "name": "Frank Ramirez",
+    "age": 16,
+    "address": {
+        "street": "James Extensions",
+        "city": "Alexanderfort",
+        "state": "South Carolina",
+        "zip": "31489"
+    },
+    "contact": {
+        "phone": "001-875-296-7071",
+        "servicePhone": "800098232"
+    },
+    "birthday": "2009-23-03",
+    "ip": "1.218.29.56",
+    "foo": "bar",
+    "profile": {
+        "about": "Measure city require human light group. Their nice record continue two education. Rather single practice long reflect fact method.",
+        "bio": "Real new need bit kid past. Former natural especially bank paper know garden. Improve lose peace.\nReceive keep population assume."
+    },
+    "currency": [
+        "LYD",
+        "Libyan dinar"
+    ]
+}
