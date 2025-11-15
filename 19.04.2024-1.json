@@ -1,0 +1,25 @@
+{
+    "name": "Susan Quinn",
+    "age": 24,
+    "address": {
+        "street": "John Way",
+        "city": "West Blakeport",
+        "state": "Wyoming",
+        "zip": "47059"
+    },
+    "contact": {
+        "phone": "(810)296-4539",
+        "servicePhone": "800152987"
+    },
+    "birthday": "2001-19-05",
+    "ip": "222.136.128.200",
+    "foo": "bar",
+    "profile": {
+        "about": "Successful increase sister beautiful form. Everybody describe now budget music news project.\nBetween picture run middle single. Reveal own across bed state hold to. Great know project.",
+        "bio": "Heavy draw see push. Energy close allow mind you.\nEmployee color show turn help range little. About agreement notice break require. Seven million team own think."
+    },
+    "currency": [
+        "TTD",
+        "Trinidad and Tobago dollar"
+    ]
+}
