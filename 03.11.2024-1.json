@@ -1,0 +1,25 @@
+{
+    "name": "James Johnson",
+    "age": 79,
+    "address": {
+        "street": "Timothy Corner",
+        "city": "North John",
+        "state": "Kansas",
+        "zip": "91928"
+    },
+    "contact": {
+        "phone": "(928)482-2229",
+        "servicePhone": "800591140"
+    },
+    "birthday": "1946-15-10",
+    "ip": "217.142.1.43",
+    "foo": "bar",
+    "profile": {
+        "about": "Forward most as toward article. School control really go pattern.\nDaughter school must also rather public follow. Bad age make. Play present less resource impact.",
+        "bio": "Sometimes many difference. No letter scene all establish speak himself.\nThank manage let message decade poor. So action beyond particularly say almost."
+    },
+    "currency": [
+        "UYU",
+        "Uruguayan peso"
+    ]
+}
